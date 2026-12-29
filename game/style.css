@@ -1,0 +1,16 @@
+/* Glacier House page frame: the rink fills the window, ice-blue on deep navy. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; height: 100%; }
+body {
+  background: radial-gradient(1200px 700px at 50% 30%, #14324d 0%, #081826 55%, #040d17 100%);
+  display: grid; place-items: center; overflow: hidden;
+  font-family: "Avenir Next", "Segoe UI", system-ui, sans-serif;
+}
+#rink-shell { width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+#ice-canvas {
+  width: 100%; height: 100%; display: block; cursor: crosshair;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, .55), 0 0 0 1px rgba(160, 210, 240, .25);
+  border-radius: 10px; touch-action: none; user-select: none;
+}
+#sr-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+#ice-canvas:focus-visible { outline: 3px solid #2ee6c8; outline-offset: 3px; }
